@@ -1,6 +1,6 @@
 ---
 name: existing-method-only
-description: 'Use when writing or modifying code. Prevents inventing calls to methods, fields, types, or APIs that do not already exist in the workspace or dependency.'
+description: "Use when writing or modifying code. Prevents inventing calls to methods, fields, types, or APIs that do not already exist in the workspace or dependency."
 ---
 
 # Existing Method Only
